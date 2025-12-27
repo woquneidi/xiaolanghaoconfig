@@ -1,0 +1,220 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.4
+  generator: "Weasel::UIStyleSettings"
+  modified_time: "Fri Dec 26 16:38:02 2025"
+  rime_version: 1.13.1
+patch:
+  style/+:
+    inline_preedit: false
+    # font_point: 15
+    # label_font_point: 13
+    # comment_font_point: 15
+    horizontal: true
+    layout:
+      min_width: 160
+      margin_x: 12
+      margin_y: 2
+      candidate_spacing: 2
+      hilite_spacing: 6
+      hilite_padding: 2
+      hilite_padding_x: 12
+      shadow_radius: 8
+      corner_radius: 8
+      shadow_offset_x: 5
+      shadow_offset_y: 5
+
+  preset_color_schemes/+:
+    myskin1:
+      # text_color: 0x89A62F
+      # label_color: 0x89A62F
+      # comment_text_color: 0x89A62F
+
+      #       # candidate_text_color: 0x89A62F
+      # # hilited_comment_text_color: 0x7F7FFF
+      # hilited_text_color: 0x7F7FFF
+      # hilited_label_color: 0x7F7FFF
+      # hilited_candidate_back_color: 0x89A62F
+      # shadow_color: 0x20000000
+
+      back_color: 0x2a2a2a
+      border_color: 0x2a2a2a
+      hilited_back_color: 0x2a2a2a
+
+
+
+      text_color: 0x89A62F
+      label_color: 0x89A62F        # 序号同色
+      comment_text_color: 0x89A62F # 拼音同色
+
+      back_color: 0x2a2a2a         # 背景：纯黑 
+      border_color: 0x2a2a2a       # 边框：纯黑 (视觉隐形)
+      hilited_back_color: 0x2a2a2a # 选中背景：纯黑 (视觉隐形)
+
+      hilited_text_color: 0x7F7FFF
+      hilited_label_color: 0x7F7FFF # 选中序号同色
+      hilited_comment_text_color: 0x7F7FFF # 选中拼音同色
+  # # "style/color_scheme": lost_temple 
+  # "style/horizontal": true
+  # "style/inline_preedit": false
+  # "style/preedit_type": composition
+  # # "style/display_tray_icon": true
+
+  # "style/layout/border": 0
+  # "style/layout/margin_x": 12
+  # "style/layout/margin_y": 2
+  # "style/layout/spacing": 0       # 强制行间距为0
+  # "style/layout/candidate_spacing": 15
+
+  # # "style/font_point": 13
+  # "style/font_face": "黑体" 
+  # # "style/preedit_type": 
+  # "style/color_scheme": myskin1
+  
+  # "preset_color_schemes/myskin1":
+  #   author: "User Custom"
+    
+  #   horizontal: true
+    
+  #   "style/inline_preedit": false 
+  #   inline_preedit: true
+    
+  #   # # --- 布局设置 (极限压缩) ---
+  #   # "style/layout/border": 0
+  #   # "style/layout/corner_radius": 5
+  #   # "style/layout/shadow_radius": 0
+  #   # "style/layout/margin_x": -1           # 左右稍微紧一点 
+  #   # "style/layout/margin_y": 1           # 【极限】上下几乎不留白，对抗微软雅黑的大行高
+  #   # "style/layout/spacing": 0            # 【极限】拼音和字之间缝隙为0
+  #   # "style/layout/candidate_spacing": 15 # 候选词间距
+
+  #   # --- 颜色定义 (BGR格式) ---
+  #   back_color: 0x2a2a2a         # 背景：纯黑 
+  #   border_color: 0x2a2a2a       # 边框：纯黑 (视觉隐形)
+  #   hilited_back_color: 0x2a2a2a # 选中背景：纯黑 (视觉隐形)
+        
+  #     # 【关键】拼音串颜色：设为纯白，确保在黑底上能看见！
+  #   # (指你正在打的 nihao 这些字母) 
+  #   composition_text_color: 0xFFFFFF
+  #   # 普通候选词 
+  #   text_color: 0x89A62F
+  #   label_color: 0x89A62F        # 序号同色
+  #   comment_text_color: 0x89A62F # 拼音同色
+
+  #   # 焦点候选词 
+  #   hilited_text_color: 0x7F7FFF
+  #   hilited_label_color: 0x7F7FFF # 选中序号同色
+  #   hilited_comment_text_color: 0x7F7FFF # 选中拼音同色
+  # # 1. MacOS 浅色/微信风
+  # "preset_color_schemes/mac_light":
+  #   name: "MacOS 浅色/微信风"
+  #   author: "Custom"
+  #   horizontal: true
+  #   inline_preedit: true
+  #   candidate_format: "%c\u2005%@\u2005"
+  #   back_color: 0xFFFFFF         # 背景白
+  #   border_color: 0xDCDCDC       # 边框灰
+  #   text_color: 0x424242         # 字深灰
+  #   hilited_text_color: 0x000000 # 选中黑
+  #   hilited_back_color: 0xD4E6FC # 选中淡蓝
+  #   label_color: 0x999999        # 序号灰
+  #   hilited_label_color: 0x000000
+  #   comment_text_color: 0x999999
+
+  # # 2. Win11 暗色 (带圆角和阴影)
+  # "preset_color_schemes/win11_dark":
+  #   name: "Win11 暗色"
+  #   author: "Custom"
+  #   horizontal: true
+  #   inline_preedit: true
+  #   # --- Win11 特有的布局参数 ---
+  #   layout/min_width: 10
+  #   layout/margin_x: 16
+  #   layout/margin_y: 8
+  #   layout/border: 2
+  #   layout/candidate_spacing: 22
+  #   layout/hilite_spacing: 6
+  #   layout/hilite_padding: 2
+  #   layout/hilite_padding_x: 8
+  #   layout/corner_radius: 10     # 圆角
+  #   layout/round_corner: 8
+  #   layout/shadow_radius: 8      # 阴影
+  #   # --- 颜色定义 ---
+  #   text_color: 0xF9F9F9         # 字白
+  #   label_color: 0xF9F9F9
+  #   back_color: 0x2C2C2C         # 背景黑
+  #   hilited_label_color: 0xF9F9F9
+  #   border_color: 0x2C2C2C       # 边框同色
+  #   hilited_text_color: 0x000000 # 选中字黑
+  #   hilited_mark_color: 0xFFC24C
+  #   hilited_candidate_back_color: 0xFFC24C # 选中背景黄/橙
+  #   shadow_color: 0x20000000
+
+  # # 3. Win11 浅色 (带圆角和阴影)
+  # "preset_color_schemes/win11_light":
+  #   name: "Win11 浅色"
+  #   author: "Custom"
+  #   horizontal: true
+  #   inline_preedit: true
+  #   # --- Win11 特有的布局参数 ---da
+  #   layout/min_width: 10
+  #   layout/margin_x: 16
+  #   layout/margin_y: 8
+  #   layout/border: 2
+  #   layout/candidate_spacing: 22
+  #   layout/hilite_spacing: 6
+  #   layout/hilite_padding: 2
+  #   layout/hilite_padding_x: 8
+  #   layout/corner_radius: 10
+  #   layout/round_corner: 8
+  #   layout/shadow_radius: 8
+  #   # --- 颜色定义 ---
+  #   text_color: 0x191919         # 字黑
+  #   label_color: 0x191919
+  #   hilited_label_color: 0x191919
+  #   back_color: 0xF9F9F9         # 背景白
+  #   border_color: 0xFFFFFF       # 边框白
+  #   hilited_mark_color: 0xC06700
+  #   hilited_candidate_back_color: 0xF0F0F0 # 选中背景浅灰
+  #   shadow_color: 0x20000000
+  # # 4. 新增：微信 / Wechat
+  # "preset_color_schemes/wechat":
+  #   name: "微信原谅绿"
+  #   author: "Custom"
+  #   horizontal: true
+  #   inline_preedit: true
+  #   label_format: "%s"
+    
+  #   # 微信皮肤特有的字体大小 (原代码要求 15 号字)
+  #   font_point: 15
+  #   label_font_point: 15
+  #   comment_font_point: 13
+    
+  #   # 布局参数 (已整合进皮肤内部，不影响其他皮肤)
+  #   layout/max_height: 0
+  #   layout/max_width: 1200
+  #   layout/min_width: 10
+  #   layout/margin_x: 10
+  #   layout/margin_y: 8
+  #   layout/candidate_spacing: 24
+  #   layout/hilite_spacing: 6
+  #   layout/hilite_padding: 3
+  #   layout/hilite_padding_x: 5
+  #   layout/corner_radius: 8      # 圆角
+  #   layout/round_corner: 8
+  #   layout/shadow_radius: 4      # 阴影
+    
+  #   # 颜色定义
+  #   back_color: 0xFFFFFF         # 白底
+  #   border_color: 0xFFFFFF       # 白边
+  #   text_color: 0x424242         # 深灰字
+  #   candidate_text_color: 0x3c3c3c
+  #   label_color: 0x999999        # 序号灰
+  #   comment_text_color: 0x999999 # 拼音灰
+    
+  #   hilited_back_color: 0x79af22           # 选中背景：微信绿
+  #   hilited_candidate_back_color: 0x79af22 # 选中背景：微信绿
+  #   hilited_text_color: 0xFFFFFF           # 选中文字：白
+  #   hilited_label_color: 0xFFFFFF          # 选中序号：白
+  #   hilited_comment_text_color: 0xFFFFFF   # 选中拼音：白
+  #   shadow_color: 0x20000000
