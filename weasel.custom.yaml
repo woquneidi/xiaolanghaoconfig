@@ -7,13 +7,13 @@ customization:
 patch:
   "global_ascii": true
 
-  "style/display_notification": false  # 关闭输入时的气泡提示/通知
-  # "style/display_tray_icon": false  # 隐藏任务栏里的[中/A]图标
+  # "style/display_notification": true  # 关闭输入时的气泡提示/通知
+  # "style/status_bar_window_type": 0
+  # "style/display_tray_icon": false  # 隐藏任务栏里的[中/A]图标   
   # "style/color_scheme": lost_temple 
   "style/horizontal": true
   "style/inline_preedit": false
   "style/preedit_type": composition
-  # "style/display_tray_icon": true
 
   "style/layout/border_width": 0
   "style/layout/margin_x": 15

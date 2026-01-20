@@ -1,0 +1,5 @@
+patch:
+  # ... 你之前的去空格代码 ...
+  "speller/delimiter": "''"
+  "switches/@0/reset": 1  # 默认英文  
+  # "switches/@1/reset": 1  # 默认英文符号

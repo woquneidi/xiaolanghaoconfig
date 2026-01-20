@@ -1,10 +1,10 @@
 __build_info:
   rime_version: 1.13.1
   timestamps:
-    default: 1765178074
-    default.custom: 1766767573
+    default: 1766818244
+    default.custom: 1768902885
     melt_eng.custom: 0
-    melt_eng.schema: 1765178073
+    melt_eng.schema: 1765178074
 algebra_abc:
   - "derive/1([4-7|9])/$1teen/"
   - "derive/11/eleven/"
@@ -692,7 +692,7 @@ key_binder:
     - {accept: KP_Add, send: plus, when: composing}
     - {accept: KP_Subtract, send: minus, when: composing}
     - {accept: KP_Divide, send: slash, when: composing}
-    - {accept: "Control+space", toggle: ascii_mode, when: always}
+    - {accept: "Control+period", toggle: ascii_punct, when: always}
   import_preset: default
   select_first_character: bracketleft
   select_last_character: bracketright

@@ -1,9 +1,9 @@
 __build_info:
   rime_version: 1.13.1
   timestamps:
-    default: 1765178074
-    default.custom: 1766767573
-    rime_ice.custom: 1766769774
+    default: 1766818244
+    default.custom: 1768902885
+    rime_ice.custom: 1768876436
     rime_ice.schema: 1765178074
     symbols_v: 1765178074
     symbols_v.custom: 0
@@ -115,7 +115,7 @@ key_binder:
     - {accept: KP_Add, send: plus, when: composing}
     - {accept: KP_Subtract, send: minus, when: composing}
     - {accept: KP_Divide, send: slash, when: composing}
-    - {accept: "Control+space", toggle: ascii_mode, when: always}
+    - {accept: "Control+period", toggle: ascii_punct, when: always}
   import_preset: default
   search: "`"
   select_first_character: bracketleft
@@ -981,6 +981,7 @@ switches:
     reset: 1
     states: ["中", "Ａ"]
   - name: ascii_punct
+    reset: 1
     states: ["¥", "$"]
   - name: traditionalization
     states: ["简", "繁"]

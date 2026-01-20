@@ -1,8 +1,8 @@
 __build_info:
   rime_version: 1.13.1
   timestamps:
-    weasel: 1765178074
-    weasel.custom: 1766770918
+    weasel: 1765178073
+    weasel.custom: 1766822022
 app_options:
   firefox.exe:
     inline_preedit: true
@@ -76,8 +76,6 @@ preset_color_schemes:
     hilited_text_color: 0x2238dc
     name: "輕盈／Brisk"
     text_color: 0x2238dc
-  clean_black:
-    display_notification: false
   cool_breeze:
     author: "skoj <skoj@qq.com>"
     back_color: 0xFFFBFB
@@ -386,10 +384,6 @@ preset_color_schemes:
     name: "純粹的形式／Purity of Form Custom"
     shadow_color: 0xb4000000
     text_color: 0x808080
-  rime_dark:
-    display_notification: false
-  rime_ice_dark:
-    display_notification: false
   skype:
     author: "Patricivs <ipatrickmac@me.com>"
     back_color: 0xefad00
@@ -547,7 +541,6 @@ style:
   color_scheme: myskin1
   comment_font_face: "Microsoft YaHei"
   comment_font_point: 13
-  display_notification: false
   display_tray_icon: false
   enhanced_position: true
   font_face: "黑体"

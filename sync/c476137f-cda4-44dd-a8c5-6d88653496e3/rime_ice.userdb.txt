@@ -1,0 +1,481 @@
+# Rime user dictionary
+#@/db_name	rime_ice
+#@/db_type	userdb
+#@/rime_version	1.13.1
+#@/tick	740
+#@/user_id	c476137f-cda4-44dd-a8c5-6d88653496e3
+a 	啊	c=8 d=2.42259 t=622
+ba 	把	c=5 d=3.18345 t=417
+ba ta 	把他	c=1 d=1 t=718
+bai 	白	c=0 d=0.1 t=220
+ban 	办	c=1 d=1 t=280
+bao cun 	保存	c=1 d=1 t=598
+bao liu 	保留	c=1 d=1 t=668
+bei jing se 	背景色	c=1 d=1.06079 t=141
+bi ru shuo 	比如说	c=1 d=1 t=59
+bi xu 	必须	c=1 d=1 t=186
+bian 	边	c=0 d=0.1 t=224
+bian bai 	变白	c=1 d=1 t=261
+bian cheng 	变成	c=2 d=1.48675 t=502
+bian cheng le 	变成了	c=1 d=1 t=513
+bian hong le 	边红了	c=1 d=1 t=225
+bian kuang 	边框	c=0 d=0.188091 t=302
+bian kuang ba 	边框把	c=1 d=1 t=141
+bian kuang da xiao 	边框大小	c=1 d=1 t=303
+bian kuang se 	边框色	c=1 d=1 t=137
+bian le 	变了	c=1 d=1 t=388
+bian ma qu 	编码区	c=1 d=1 t=297
+biao dian 	标点	c=4 d=3.59822 t=694
+biao dian fu hao 	标点符号	c=1 d=1 t=637
+biao qian 	标签	c=1 d=1 t=709
+bing mei you 	并没有	c=1 d=1 t=697
+bu neng 	不能	c=3 d=1.06631 t=729
+bu sheng xiao 	不生效	c=1 d=1 t=191
+bu shi 	不是	c=2 d=1.60653 t=393
+bu tong 	不同	c=3 d=2.59282 t=450
+bu tui 	不退	c=0 d=0.1 t=288
+bu tui li le 	不退离了	c=1 d=1 t=289
+bu xian shi 	不显示	c=1 d=1 t=739
+bu xing 	不行	c=2 d=0.962234 t=406
+bu xu yao 	不需要	c=1 d=1 t=259
+bu yi yang 	不一样	c=0 d=0.1 t=158
+cang ku 	仓库	c=1 d=1 t=608
+cao zuo 	操作	c=1 d=1 t=70
+ce ding 	测定	c=0 d=0.1 t=199
+cha dao 	查到	c=1 d=1 t=657
+cha kan 	查看	c=0 d=0.1 t=653
+cha le 	叉了	c=1 d=1 t=620
+chong qi 	重启	c=1 d=1 t=688
+chong qi dian nao 	重启电脑	c=0 d=0.1 t=534
+chong qi dian nao le 	重启电脑了	c=1 d=1 t=535
+chong xin 	重新	c=1 d=1 t=690
+chu xian 	出现	c=0 d=0.1 t=541
+chu xian de 	出现的	c=1 d=1 t=720
+chuan 	串	c=2 d=1.98511 t=152
+chuang 	窗	c=1 d=1 t=734
+chuang jian 	创建	c=1 d=1 t=607
+chuang kou 	窗口	c=4 d=3.14039 t=590
+chuang kou xia 	窗口下	c=1 d=1 t=448
+chuang kou zhong 	窗口中	c=1 d=1 t=453
+ci de 	刺得	c=1 d=1 t=604
+ci ku 	词库	c=11 d=2.0895 t=601
+cong 	从	c=1 d=1 t=355
+cun zai 	存在	c=0 d=0.1 t=343
+cuo le 	错了	c=1 d=1 t=118
+da kai 	打开	c=2 d=2.00611 t=579
+da kai shi 	打开是	c=2 d=1.48432 t=691
+da xiao 	大小	c=1 d=1.07711 t=354
+da xiao xie 	大小写	c=1 d=1 t=442
+da xie suo ding 	大写锁定	c=1 d=1.09005 t=428
+dai ma 	代码	c=7 d=1.66482 t=674
+dan shi 	但是	c=5 d=2.30184 t=712
+dang 	当	c=1 d=1 t=491
+dang qian 	当前	c=1 d=1 t=492
+de 	的	c=9 d=3.77832 t=560
+dei 	得	c=0 d=0.1 t=181
+dei xie cheng zhe yang 	得写成这样	c=1 d=1 t=182
+deng deng 	等等	c=1 d=1 t=609
+di er zhong 	第二种	c=1 d=1 t=532
+di fang 	地方	c=1 d=1 t=396
+di yi ge 	第一个	c=1 d=1 t=475
+dian 	点	c=1 d=1 t=619
+dian nao 	电脑	c=0 d=0.1 t=200
+dian nao shang de 	电脑上的	c=1 d=1 t=201
+dian yi ci 	点一次	c=1 d=1 t=625
+dong tai 	动态	c=0 d=0.1 t=526
+dong tai tu biao 	动态图标	c=1 d=1 t=489
+dou 	都	c=2 d=1.32277 t=385
+dou cun zai 	都存在	c=1 d=1 t=344
+dou hui 	都会	c=1 d=1 t=548
+dou mei 	都没	c=0 d=0.1 t=541
+dou mei chu xian 	都没出现	c=1 d=1 t=542
+dou mei you 	都没有	c=1 d=1 t=644
+dou shi ai 	都是爱	c=0 d=0.1 t=180
+dou shi ai de sa dan 	都是爱的撒旦	c=1 d=1 t=181
+dui le 	对了	c=0 d=0.1 t=677
+en 	嗯	c=0 d=0.1 t=678
+er qie 	而且	c=3 d=1.1842 t=677
+fa 	法	c=1 d=1 t=97
+fan 	翻	c=1 d=1 t=730
+fang 	放	c=1 d=1 t=25
+fang an 	方案	c=3 d=2.25719 t=643
+fang dao 	放到	c=1 d=1.09005 t=31
+fang zai 	放在	c=1 d=1 t=52
+fei 	非	c=0 d=0.1 t=428
+fei da xie suo ding 	非大写锁定	c=1 d=1 t=429
+fen lei 	分类	c=1 d=1 t=58
+fu hao 	符号	c=1 d=1 t=705
+fu yong 	复用	c=1 d=1 t=599
+gai bian 	改变	c=1 d=1 t=409
+gai cheng 	改成	c=4 d=3.14892 t=437
+gai cheng zhe ge 	改成这个	c=1 d=1 t=226
+gai de 	改的	c=1 d=1 t=392
+gai le 	改了	c=1 d=1 t=711
+gai wei 	改为	c=1 d=1 t=439
+gan jue 	感觉	c=1 d=1 t=197
+gao liang 	高亮	c=0 d=0.1 t=141
+gao liang bei jing se 	高亮背景色	c=1 d=1 t=142
+ge 	个	c=1 d=1 t=725
+ge 	各	c=1 d=1 t=316
+gei 	给	c=1 d=0.364477 t=432
+gei ta men 	给他们	c=1 d=1 t=57
+gei wo 	给我	c=2 d=1.45612 t=249
+gen ju 	根据	c=1 d=1 t=698
+geng duo de 	更多的	c=1 d=1 t=93
+geng gai 	更改	c=2 d=2.08661 t=113
+geng gai de 	更改的	c=1 d=1 t=107
+geng hao yong 	更好用	c=1 d=1 t=91
+gong zuo 	工作	c=2 d=1.98511 t=555
+guo da 	过大	c=2 d=1.79057 t=312
+hai mei 	还没	c=0 d=0.1 t=62
+hai mei xia zai 	还没下载	c=1 d=1 t=63
+hai shi 	还是	c=11 d=4.49008 t=713
+hai shi bu xing 	还是不行	c=2 d=1.8825 t=544
+hai shi mei yong 	还是没用	c=1 d=1 t=378
+hai shi mei you 	还是没有	c=1 d=1 t=150
+hai shi zhe yang 	还是这样	c=1 d=1 t=204
+hao le 	好了	c=1 d=1 t=386
+hao xiang 	好像	c=1 d=1 t=139
+he 	和	c=13 d=4.76677 t=642
+he wo de 	和我的	c=1 d=1 t=158
+hei se 	黑色	c=1 d=1 t=135
+hei ti 	黑体	c=2 d=1.99501 t=217
+hen duo 	很多	c=2 d=1.94649 t=22
+hen za 	很杂	c=1 d=1 t=12
+hong le 	红了	c=0 d=0.1 t=224
+hou 	后	c=2 d=1.55711 t=686
+hou xuan 	候选	c=3 d=1.66911 t=349
+hou xuan ci 	候选词	c=1 d=1 t=731
+hou xuan qu 	候选区	c=1 d=1 t=299
+hou xuan zi 	候选字	c=3 d=2.405 t=309
+hui ba 	会把	c=1 d=1 t=360
+hui chu xian 	会出现	c=0 d=0.1 t=524
+hui chu xian de 	会出现的	c=1 d=1 t=525
+hui da 	回答	c=1 d=1 t=286
+hui fu 	恢复	c=1 d=1 t=560
+huo zhe 	或者	c=1 d=1 t=689
+ji lu 	记录	c=1 d=1 t=549
+ji xu jin xing 	继续进行	c=0 d=0.1 t=622
+ji xu jin xing a 	继续进行啊	c=1 d=1 t=623
+ji yi 	记忆	c=1 d=1 t=671
+ji yi gong neng 	记忆功能	c=1 d=1 t=715
+ji zhong 	几种	c=1 d=1 t=540
+jia 	夹	c=1 d=1 t=577
+jia jin qu 	加进去	c=1 d=1 t=124
+jian cha 	检查	c=1 d=1 t=478
+jian ge 	间隔	c=1 d=1 t=277
+jian ju 	间距	c=7 d=5.22475 t=311
+jian ru 	键入	c=1 d=1 t=362
+jian yan 	检验	c=0 d=0.1 t=470
+jiao dian 	焦点	c=1 d=1 t=127
+jie jue 	解决	c=1 d=1 t=263
+jing gao 	警告	c=2 d=1.94176 t=628
+jiu shi 	就是	c=2 d=0.724824 t=542
+jiu shi xiao lang hao de 	就是小狼毫的	c=1 d=1 t=543
+jiu shi zai 	就是在	c=1 d=1 t=474
+jiu shi zheng que de 	就是正确的	c=1 d=1 t=395
+kan qi lai 	看起来	c=1 d=1 t=90
+ke bu ke yi 	可不可以	c=1 d=1 t=27
+ke yi 	可以	c=2 d=1.22764 t=406
+kong ge 	空格	c=2 d=1.95824 t=403
+kong zhi 	控制	c=1 d=1 t=317
+kuai jie jian 	快捷键	c=2 d=1.29969 t=653
+kuang 	框	c=3 d=2.93272 t=350
+kuang li mian 	框里面	c=1 d=1 t=341
+lao 	老	c=1 d=1 t=575
+le 	了	c=2 d=1.09963 t=733
+li 	里	c=0 d=0.1 t=332
+li le 	离了	c=0 d=0.1 t=288
+li mian 	里面	c=3 d=0.477977 t=672
+li mian shi 	里面是	c=1 d=1 t=534
+liang ge 	两个	c=2 d=1.97045 t=48
+ling yi ge 	另一个	c=3 d=1.60999 t=584
+ma 	吗	c=4 d=1.76666 t=370
+mai 	买	c=0 d=0.1 t=273
+mai nong 	卖弄	c=0 d=0.1 t=188
+mei bian 	没变	c=2 d=2.17233 t=224
+mei bian bai 	没变白	c=1 d=1 t=221
+mei bian hua 	没变化	c=2 d=1.50409 t=376
+mei ci 	每次	c=1 d=1 t=545
+mei le 	没了	c=1 d=1 t=334
+mei sheng xiao 	没生效	c=4 d=2.34215 t=533
+mei yong 	没用	c=0 d=0.1 t=377
+mei you 	没有	c=9 d=5.61617 t=738
+mei you cheng gong 	没有成功	c=1 d=1 t=371
+mei you zhe yi hang 	没有这一行	c=1 d=1 t=676
+mei zhao dao 	没找到	c=1 d=1 t=365
+ming zi 	名字	c=1 d=1 t=387
+mo ren 	默认	c=7 d=5.93173 t=703
+mo ren shi 	默认是	c=1 d=1 t=463
+mu lu 	目录	c=2 d=1.97045 t=562
+na li 	哪里	c=1 d=1 t=116
+na me 	那么	c=0 d=0.1 t=558
+na me zen me 	那么怎么	c=1 d=1 t=559
+na ru guo 	那如果	c=1 d=1 t=20
+na xie 	哪些	c=1 d=1 t=318
+na zai 	那在	c=1 d=1 t=456
+ne 	呢	c=2 d=1.74826 t=84
+nei bu 	内部	c=1 d=1.09139 t=438
+nei bu qie huan 	内部切换	c=1 d=1 t=421
+ni 	你	c=2 d=1.97045 t=253
+ni de 	你的	c=1 d=0.914647 t=273
+ni kan dao 	你看到	c=1 d=1 t=173
+ni shi shi 	你试试	c=1 d=1 t=291
+ni shuo de 	你说的	c=1 d=1 t=539
+ni zhe ge 	你这个	c=1 d=1 t=215
+nong cheng 	弄成	c=1 d=1 t=416
+o 	哦	c=0 d=0.1 t=592
+pei zhi 	配置	c=3 d=2.32665 t=306
+pi fu 	皮肤	c=3 d=1.99252 t=301
+pi fu shi 	皮肤是	c=1 d=1 t=284
+pin yin 	拼音	c=3 d=2.38994 t=260
+pin yin chuan 	拼音串	c=8 d=5.88241 t=347
+ping mu 	屏幕	c=1 d=1 t=486
+qi ta 	其他	c=1 d=1 t=131
+qi ta zi fu 	其他字符	c=1 d=1 t=405
+qie huan 	切换	c=10 d=5.44984 t=700
+qie huan de 	切换的	c=2 d=1.2739 t=670
+qie huan dong tai 	切换动态	c=1 d=1 t=527
+qie huan zhong ying wen 	切换中英文	c=0 d=0.1 t=521
+qie huan zhong ying wen shi 	切换中英文时	c=1 d=1 t=522
+qing kuang 	情况	c=1 d=1 t=541
+qu yu 	区域	c=1 d=1.05543 t=319
+que shi 	确实	c=2 d=1.19205 t=710
+ran hou 	然后	c=6 d=2.00076 t=586
+rang 	让	c=6 d=2.05703 t=630
+rang ta 	让他	c=1 d=1 t=667
+rang ta men 	让他们	c=1 d=1 t=100
+ru guo 	如果	c=2 d=1.95123 t=46
+ruan jian 	软件	c=1 d=1 t=447
+sa dan 	撒旦	c=0 d=0.1 t=180
+se 	色	c=0 d=0.1 t=136
+shan chu 	删除	c=0 d=0.1 t=406
+shan chu bu xing 	删除不行	c=1 d=1 t=407
+shan diao 	删掉	c=0 d=0.1 t=398
+shan diao kong ge 	删掉空格	c=1 d=1 t=399
+shang 	上	c=1 d=1 t=524
+shang ci 	上次	c=1 d=1.08511 t=553
+shang ci de 	上次的	c=1 d=0.586752 t=698
+shang de 	上的	c=0 d=0.1 t=200
+shang mian 	上面	c=1 d=1.0865 t=174
+shang mian you 	上面有	c=1 d=1 t=146
+shang shang ci 	上上次	c=0 d=0.1 t=560
+shang shang ci da kai de 	上上次打开的	c=1 d=1 t=561
+she zhi 	设置	c=3 d=1.9276 t=596
+sheng xiao 	生效	c=3 d=2.91683 t=480
+sheng xiao le 	生效了	c=1 d=1 t=244
+shi 	时	c=3 d=2.59231 t=547
+shi 	是	c=13 d=5.34798 t=579
+shi 	视	c=1 d=1 t=615
+shi cuo de 	是错的	c=1 d=1 t=229
+shi da kai 	是打开	c=1 d=1 t=580
+shi fou 	是否	c=1 d=1 t=155
+shi fou shi 	是否是	c=1 d=1 t=638
+shi fou zai 	是否在	c=1 d=1 t=157
+shi hou 	时候	c=3 d=1.83856 t=685
+shi shen me 	是什么	c=1 d=1 t=138
+shi shen me yi si 	是什么意思	c=1 d=1 t=706
+shi wo de 	是我的	c=0 d=0.1 t=166
+shi xiao le 	失效了	c=1 d=1 t=736
+shi yi ge 	是一个	c=1 d=1 t=610
+shi yong de 	使用的	c=1 d=1 t=283
+shi zhe ge 	是这个	c=2 d=1.16864 t=724
+shi zhe yang 	是这样	c=1 d=1 t=122
+shu fa 	书法	c=0 d=0.1 t=167
+shu ru 	输入	c=2 d=1.12938 t=505
+shu ru fa 	输入法	c=7 d=4.2914 t=728
+shu ru kuang 	输入框	c=2 d=1.48781 t=523
+shu ru kuang li 	输入框里	c=1 d=1 t=333
+shu ru shi 	输入时	c=1 d=1 t=356
+shu xing 	属性	c=1 d=1 t=257
+shuo ming 	说明	c=1 d=1 t=314
+sou gou 	搜狗	c=1 d=1.0956 t=176
+sou gou shu fa 	搜狗书法	c=1 d=1 t=168
+sui shi 	随时	c=1 d=1 t=112
+suo jin 	缩进	c=1 d=1 t=117
+suo xiao 	缩小	c=1 d=1 t=237
+suo yi shuo 	所以说	c=1 d=1 t=34
+ta 	他	c=0 d=0.1 t=612
+ta bu 	他不	c=1 d=1 t=622
+ta de 	它的	c=1 d=0.740824 t=396
+ta men 	他们	c=1 d=1 t=587
+ta zhe ge 	他这个	c=1 d=1 t=287
+tai da 	太大	c=1 d=1 t=278
+tai da le 	太大了	c=1 d=1 t=196
+tiao 	调	c=1 d=1 t=320
+tong shi 	同时	c=1 d=1 t=40
+tong yi 	同一	c=0 d=0.1 t=588
+tu 	图	c=1 d=1 t=125
+tu bai 	涂白	c=0 d=0.1 t=592
+tu bai o 	涂白哦	c=1 d=1 t=593
+tu biao 	图标	c=9 d=5.79098 t=594
+tu er 	图二	c=1 d=1 t=129
+tu pian 	图片	c=0 d=0.1 t=166
+tu pian shi wo de 	图片是我的	c=1 d=1 t=167
+tui li 	推理	c=1 d=1 t=290
+wai guan 	外观	c=1 d=1 t=98
+wai guan she zhi 	外观设置	c=1 d=1 t=384
+wai mian 	外面	c=2 d=1.47001 t=339
+wei shen me 	为什么	c=2 d=1.08291 t=726
+wen 	文	c=2 d=1.45841 t=640
+wen jian 	文件	c=4 d=2.9159 t=576
+wen jian jia 	文件夹	c=6 d=2.6002 t=611
+wen jian zi yuan guan li qi 	文件资源管理器	c=2 d=1.98511 t=585
+wen ti 	问题	c=3 d=2.53301 t=295
+wen zi 	文字	c=1 d=1 t=708
+wo 	我	c=7 d=3.41226 t=727
+wo bi xu 	我必须	c=1 d=1 t=50
+wo bu neng 	我不能	c=1 d=1 t=71
+wo bu zhi dao 	我不知道	c=1 d=1 t=136
+wo de 	我的	c=2 d=1.75875 t=241
+wo de yao qiu shi 	我的要求是	c=1 d=1 t=165
+wo gai 	我该	c=0 d=0.1 t=390
+wo gai de 	我该的	c=1 d=1 t=391
+wo shang ci de 	我上次的	c=1 d=1 t=699
+wo she zhi 	我设置	c=1 d=1 t=476
+wo xia 	我下	c=0 d=0.1 t=3
+wo xia zai 	我下载	c=1 d=1 t=21
+wo xia zai le 	我下在了	c=1 d=1 t=4
+wo xian zai 	我现在	c=3 d=1.79263 t=258
+wo xiang 	我想	c=3 d=1.25286 t=666
+wo xiang he 	我想喝	c=1 d=1 t=169
+wo xiang yao 	我想要	c=1 d=1 t=413
+wo xiang zai 	我想在	c=2 d=1.85214 t=451
+wo xie 	我写	c=0 d=0.1 t=677
+wo xie dui le 	我写对了	c=1 d=1 t=678
+wo yong de 	我用的	c=1 d=1 t=465
+wo zai 	我再	c=3 d=1.91199 t=655
+wo zen me 	我怎么	c=1 d=1 t=123
+wo zhe 	我这	c=1 d=1 t=324
+wo zhe xie 	我这些	c=1 d=1 t=595
+wo zhi jie 	我直接	c=1 d=1 t=7
+wu shi 	五十	c=1 d=1 t=614
+wu song 	雾凇	c=6 d=2.04287 t=600
+xia 	下	c=0 d=0.141895 t=447
+xia mai ni de 	下买你的	c=1 d=1 t=274
+xia mian de 	下面的	c=1 d=1 t=275
+xia mian shi 	下面是	c=1 d=1 t=281
+xia zai 	下载	c=2 d=1.89854 t=62
+xia zai ci ku 	下载词库	c=1 d=1 t=9
+xia zai de 	下载的	c=1 d=1 t=73
+xia zai le 	下载了	c=3 d=2.79348 t=78
+xian shi 	显示	c=4 d=2.50524 t=591
+xian zai 	现在	c=1 d=1 t=735
+xiao chu 	消除	c=1 d=1 t=372
+xiao lang hao 	小狼毫	c=16 d=5.94728 t=722
+xiao lang hao de 	小狼毫的	c=1 d=0.405746 t=542
+xie 	些	c=0 d=0.1 t=189
+xie cheng 	写成	c=0 d=0.199501 t=182
+xie cheng zhe yang 	写成这样	c=1 d=1 t=183
+xie cuo le 	写错了	c=1 d=1 t=250
+xie li 	协力	c=0 d=0.1 t=188
+xie li mai nong 	协力卖弄	c=1 d=1 t=189
+xie li mian 	些里面	c=1 d=1 t=190
+xie zai 	写在	c=2 d=1.65705 t=187
+xie zai 	卸载	c=1 d=1 t=102
+xin wen jian jia 	新文件夹	c=1 d=1 t=573
+xiu gai le 	修改了	c=1 d=1 t=377
+xuan fu chuang 	悬浮窗	c=1 d=1 t=721
+xuan xiang li mian 	选项里面	c=1 d=1 t=737
+yan se 	颜色	c=1 d=1.08564 t=230
+yan se bian ma 	颜色编码	c=1 d=1 t=203
+yan se ce ding 	颜色测定	c=1 d=1 t=200
+yao 	要	c=1 d=1 t=86
+yao gai 	要改	c=1 d=1 t=255
+yao me 	要么	c=2 d=1.97045 t=251
+yao qiu 	要求	c=0 d=0.1 t=158
+yao qiu bu yi yang 	要求不一样	c=1 d=1 t=159
+yao qiu shi 	要求是	c=0 d=0.1 t=164
+ye 	也	c=0 d=0.1 t=222
+ye mei bian 	也没变	c=1 d=1 t=223
+ye mei yong 	也没用	c=1 d=1 t=400
+ye mian 	页面	c=1 d=1 t=732
+ye shi 	也是	c=1 d=1 t=459
+yi ding 	一定	c=1 d=1 t=243
+yi ge 	一个	c=7 d=3.46523 t=581
+yi ge ci ku 	一个词库	c=1 d=1 t=28
+yi ge wen jian jia 	一个文件夹	c=1 d=1 t=571
+yi kuai 	一块	c=0 d=0.1 t=201
+yi kuai qu yu 	一块区域	c=1 d=1 t=202
+yi xia 	一下	c=1 d=1 t=315
+yi yang 	一样	c=2 d=1.2739 t=431
+yin wei wo 	因为我	c=1 d=1 t=383
+ying gai 	应该	c=1 d=1 t=82
+ying wen 	英文	c=12 d=5.34627 t=704
+yong hu 	用户	c=2 d=1.83527 t=53
+yong hu wen jian jia 	用户文件夹	c=1 d=1 t=33
+yong you 	拥有	c=1 d=1 t=351
+you 	有	c=0 d=0.1 t=145
+you ge 	有个	c=1 d=1 t=119
+you kong ge 	有空格	c=1 d=1 t=390
+you le 	有了	c=2 d=1.97531 t=330
+you mei you 	有没有	c=2 d=1.96561 t=479
+you shen me bu tong 	有什么不同	c=1 d=1 t=322
+you xia jiao 	右下角	c=3 d=2.58433 t=511
+you yi ge 	有一个	c=1 d=1 t=175
+yuan ben 	原本	c=1 d=1 t=114
+yuan ben de 	原本的	c=1 d=1 t=652
+za luan 	杂乱	c=0 d=0.1 t=50
+za luan de 	杂乱的	c=1 d=1 t=51
+za ye 	咋也	c=1 d=1 t=288
+zai 	在	c=3 d=0.801863 t=588
+zai da kai 	再打开	c=2 d=1.93707 t=583
+zai fang dao 	在放到	c=1 d=1 t=32
+zai le 	在了	c=0 d=0.1 t=3
+zai na 	在哪	c=0 d=0.1 t=653
+zai na cha kan 	在哪查看	c=1 d=1 t=654
+zai tong yi 	在同一	c=1 d=1 t=589
+zai tong yi ge 	在同一个	c=1 d=1 t=578
+zan shi 	暂时	c=1 d=1 t=38
+zen me 	怎么	c=14 d=6.51325 t=632
+zen me ban 	怎么办	c=2 d=1.25032 t=612
+zen me fang 	怎么放	c=1 d=1 t=83
+zen me gai 	怎么改	c=1 d=1 t=432
+zen me gei 	怎么给	c=1 d=1 t=433
+zen me guan bi 	怎么关闭	c=2 d=1.81873 t=521
+zen me jian yan 	怎么检验	c=1 d=1 t=471
+zen me qu xiao 	怎么取消	c=1 d=1 t=364
+zen me rang 	怎么让	c=1 d=0.918731 t=612
+zen me rang ta 	怎么让他	c=1 d=1 t=613
+zen me tiao zheng 	怎么调整	c=1 d=1 t=313
+zhan tie dao 	粘贴到	c=1 d=1 t=16
+zhao cuo le 	找错了	c=1 d=1 t=254
+zhe 	这	c=0 d=0.1 t=139
+zhe ge 	这个	c=5 d=1.9923 t=707
+zhe ji ge 	这几个	c=1 d=1 t=95
+zhe mei you 	这没有	c=1 d=1 t=140
+zhe shi 	这是	c=0 d=0.125158 t=672
+zhe shi li mian 	这是里面	c=1 d=1 t=673
+zhe shi ta de 	这是它的	c=1 d=1 t=397
+zhe shi wo 	这是我	c=1 d=1 t=304
+zhe shi wo de 	这是我的	c=0 d=0.1 t=205
+zhe shi wo de dai ma 	这是我的代码	c=1 d=1 t=206
+zhe xie 	这些	c=0 d=0.1 t=594
+zhe yang 	这样	c=0 d=0.199501 t=182
+zhe yang de 	这样的	c=1 d=1 t=177
+zhe yi hang 	这一行	c=0 d=0.1 t=675
+zheng que de 	正确的	c=0 d=0.1 t=394
+zhi hou 	之后	c=2 d=1.27381 t=621
+zhi hou zen me 	之后怎么	c=1 d=1 t=477
+zhi jian 	之间	c=1 d=1 t=310
+zhi jie 	直接	c=1 d=1 t=15
+zhi yao 	只要	c=1 d=1 t=262
+zhi yong 	只用	c=2 d=1.98511 t=606
+zhong 	中	c=4 d=3.02518 t=656
+zhong wen 	中文	c=7 d=4.24781 t=696
+zhong wen de 	中文的	c=1 d=1 t=501
+zhong wen shu ru fa 	中文输入法	c=1 d=1 t=660
+zhong ying 	中英	c=2 d=1.6942 t=483
+zhong ying qie huan 	中英切换	c=1 d=1 t=516
+zhong ying wen 	中英文	c=5 d=2.41524 t=683
+zhong ying wen en 	中英文嗯	c=1 d=1 t=679
+zhong zhou yun 	中州韵	c=1 d=1 t=649
+zhu shi 	注释	c=2 d=1.9802 t=398
+zhu shou 	助手	c=1 d=1 t=651
+zhuang tai lan 	状态栏	c=1 d=1 t=740
+zi 	字	c=1 d=1 t=507
+zi ti 	字体	c=2 d=1.73113 t=353
+zi ti de 	字体的	c=1 d=1 t=294
+zong 	总	c=0 d=0.1 t=30
+zong wen jian jia 	总文件夹	c=1 d=1 t=31
+zuo le 	做了	c=1 d=1 t=517
